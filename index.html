@@ -6,7 +6,7 @@
 <style>
 :root{--g1:#e6e6e6;--g2:#bdbdbd;--bl:#5081c8;--rd:#d71920;--ink:#161616;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 *{box-sizing:border-box;margin:0;padding:0}[hidden]{display:none!important}
-html,body{height:100%;overflow:hidden;background:#2e4a2b;font:12px/1.4 "Noto Sans KR","Malgun Gothic","Apple SD Gothic Neo",sans-serif;color:var(--ink);user-select:none}
+html,body{height:100%;overflow:hidden;background:#2e4a2b;font:14px/1.4 "Noto Sans KR","Malgun Gothic","Apple SD Gothic Neo",sans-serif;color:var(--ink);user-select:none}
 :focus-visible{outline:2px solid #3b78d0;outline-offset:1px}
 #boot{position:fixed;inset:0;z-index:99999;background:radial-gradient(ellipse at 50% 45%,#e4e1d9,#d6d3ca);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12vh;transition:opacity .6s}
 #boot img{width:min(47vw,560px);filter:drop-shadow(0 2px 4px rgba(190,40,40,.45))}
@@ -20,11 +20,11 @@ input,textarea{font:inherit;user-select:text;border:1px solid #888;border-radius
 button{font:inherit;border:1px solid #7a7a7a;border-radius:11px;padding:2px 13px;color:#111;background:linear-gradient(#fff,#e8e8e8 50%,#d2d2d2);box-shadow:0 1px 1px rgba(0,0,0,.25);cursor:pointer}
 button:active:not(:disabled){background:linear-gradient(#9fc0ee,#5f93d6)}button:disabled{opacity:.45;cursor:default}
 #os{position:fixed;inset:0;background:#35552f center/cover no-repeat}
-#mb{position:absolute;top:0;left:0;right:0;height:28px;background:url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAAcCAIAAAAvP0KbAAAAO0lEQVR4nHWMsQ3AMAzDCHnx9517SX/xMVImZ+tAQKAAMjMC1N2qKiVREgF3J5FtAbJ9+fPr9t/G+z0HGMA9boTmwk8AAAAASUVORK5CYII=) repeat-x;border-bottom:1px solid #8c8c8c;display:flex;align-items:center;font-size:13px;z-index:9000}
-#mb>*{flex:none}#mb .st{height:28px;cursor:pointer}#mb b{margin:0 12px 0 6px}#mb a{padding:0 9px;cursor:default}#mb a:hover{background:#4c7fc6;color:#fff}#mb .sp{flex:1}#mb .tr{height:28px}#ck{margin:0 10px 0 6px}
+#mb{position:absolute;top:0;left:0;right:0;height:28px;background:url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAAcCAIAAAAvP0KbAAAAO0lEQVR4nHWMsQ3AMAzDCHnx9517SX/xMVImZ+tAQKAAMjMC1N2qKiVREgF3J5FtAbJ9+fPr9t/G+z0HGMA9boTmwk8AAAAASUVORK5CYII=) repeat-x;border-bottom:1px solid #8c8c8c;display:flex;align-items:center;font-size:15px;z-index:9000}
+#mb>*{flex:none}#mb .st{height:28px;cursor:pointer}#mb b{margin:0 12px 0 6px}#mb a{padding:0 11px;cursor:default}#mb a:hover{background:#4c7fc6;color:#fff}#mb .sp{flex:1}#mb .tr{height:28px}#ck{margin:0 10px 0 6px}
 .w{position:absolute;display:flex;flex-direction:column;background:#fff;border-radius:6px 6px 0 0;box-shadow:0 0 0 1px rgba(0,0,0,.45),0 10px 28px rgba(0,0,0,.4);resize:both;overflow:hidden;min-width:260px;min-height:120px}
 .w.f{box-shadow:0 0 0 1px rgba(0,0,0,.6),0 18px 46px rgba(0,0,0,.6)}
-.t{height:23px;flex:none;background:linear-gradient(#ececec,#d3d3d3 48%,#bdbdbd);border-bottom:1px solid #707070;display:flex;align-items:center;padding:0 7px;font-size:13px;text-shadow:0 1px 0 #fffa;cursor:default;touch-action:none}
+.t{height:26px;flex:none;background:linear-gradient(#ececec,#d3d3d3 48%,#bdbdbd);border-bottom:1px solid #707070;display:flex;align-items:center;padding:0 7px;font-size:15px;text-shadow:0 1px 0 #fffa;cursor:default;touch-action:none}
 .t span{flex:1;text-align:center;margin-right:52px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .l{width:13px;height:13px;border-radius:50%;margin-right:5px;border:1px solid #777;background:radial-gradient(circle at 40% 30%,#fff,#c4c4c4 45%,#8e8e8e);cursor:pointer}
 .f .l:nth-child(1){background:radial-gradient(circle at 40% 30%,#ffd5cd,#e8493b 55%,#a02a20);border-color:#8f2a21}
@@ -32,14 +32,14 @@ button:active:not(:disabled){background:linear-gradient(#9fc0ee,#5f93d6)}button:
 .f .l:nth-child(3){background:radial-gradient(circle at 40% 30%,#d5f6c8,#4fbe4a 55%,#2a7d27);border-color:#2f7a2c}
 .c{flex:1;min-height:0;overflow:auto;display:flex;flex-direction:column;background:#fff}
 #dk{position:absolute;left:50%;bottom:0;transform:translateX(-50%);display:flex;align-items:flex-end;gap:4px;padding:0 26px 9px;z-index:8000}
-#dk:before{content:"";position:absolute;left:0;right:0;bottom:0;height:54px;background:linear-gradient(rgba(255,255,255,.55),rgba(255,255,255,.16));clip-path:polygon(6% 0,94% 0,100% 100%,0 100%);border-bottom:2px solid rgba(255,255,255,.75)}
+#dk:before{content:"";position:absolute;left:0;right:0;bottom:0;height:70px;background:linear-gradient(rgba(255,255,255,.55),rgba(255,255,255,.16));clip-path:polygon(6% 0,94% 0,100% 100%,0 100%);border-bottom:2px solid rgba(255,255,255,.75)}
 #dk>div,#mz>div{position:relative;flex:none}#mz{display:flex;align-items:flex-end;gap:4px}
-#dk img{display:block;width:56px;height:56px;-webkit-box-reflect:below -2px linear-gradient(transparent 74%,rgba(255,255,255,.35))}
-#dk .lb{display:none;position:absolute;bottom:100%;left:50%;transform:translateX(-50%);margin-bottom:10px;white-space:nowrap;background:rgba(20,20,20,.86);color:#fff;border-radius:9px;padding:2px 11px;font-size:13px;box-shadow:0 2px 6px #0007;pointer-events:none}
+#dk img{display:block;width:72px;height:72px;-webkit-box-reflect:below -2px linear-gradient(transparent 74%,rgba(255,255,255,.35))}
+#dk .lb{display:none;position:absolute;bottom:100%;left:50%;transform:translateX(-50%);margin-bottom:10px;white-space:nowrap;background:rgba(20,20,20,.86);color:#fff;border-radius:9px;padding:2px 11px;font-size:15px;box-shadow:0 2px 6px #0007;pointer-events:none}
 #dk>div:hover .lb,#mz>div:hover .lb{display:block}
 #dk .run:after{content:"";position:absolute;left:50%;bottom:-8px;width:6px;height:6px;margin-left:-3px;border-radius:50%;background:radial-gradient(#fff,#9fd0ff 60%,#4a86d8);box-shadow:0 0 6px #8cf}
 #dk .bn{animation:bn .36s ease-in-out 2}@keyframes bn{50%{transform:translateY(-30px)}}
-#dk .sep{width:2px;height:52px;margin:0 6px 6px;background:linear-gradient(rgba(255,255,255,0),rgba(255,255,255,.85),rgba(255,255,255,0))}
+#dk .sep{width:2px;height:68px;margin:0 6px 6px;background:linear-gradient(rgba(255,255,255,0),rgba(255,255,255,.85),rgba(255,255,255,0))}
 #ts{position:absolute;top:36px;right:12px;display:flex;flex-direction:column;gap:8px;z-index:8500;width:270px}
 #ts div{background:rgba(30,30,30,.82);color:#fff;border-radius:8px;padding:8px 12px;box-shadow:0 4px 14px #0008;animation:fi .3s}#ts b{color:#ff8a8a;display:block}@keyframes fi{from{opacity:0}}
 .mh{display:flex;gap:14px;padding:9px 12px;background:linear-gradient(#f6f6f6,#dcdcdc);border-bottom:1px solid #aaa}.pl{flex:1}.pl b{font-size:14px;color:var(--rd)}
@@ -60,8 +60,8 @@ table{border-collapse:collapse;width:100%;font-size:11.5px;font-variant-numeric:
 .st2{padding:12px 16px;display:flex;flex-direction:column;gap:10px;overflow:auto}.wl{display:flex;gap:8px;flex-wrap:wrap}.wl img{width:92px;height:58px;object-fit:cover;border:2px solid #999;border-radius:3px;cursor:pointer}.wl img.on{border-color:var(--bl);box-shadow:0 0 6px var(--bl)}.st2 textarea{width:100%;height:90px;font:11px monospace}
 .ab{align-items:center;text-align:center;padding:14px 20px;gap:6px;background:linear-gradient(#f2f2f2,#e2e2e2)}.ab img{width:190px}
 .mt{margin-top:4px}
-#sm{position:absolute;top:28px;left:0;min-width:200px;background:rgba(244,244,244,.97);border:1px solid #888;border-top:0;border-radius:0 0 6px 6px;box-shadow:0 8px 20px #0008;z-index:9500;padding:3px 0;font-size:13px}
-#sm a{display:block;padding:3px 20px;cursor:default;white-space:nowrap}#sm a:hover:not(.h){background:#4c7fc6;color:#fff}#sm a.h{color:#777;font-size:11px}#sm hr{border:0;border-top:1px solid #bbb;margin:3px 0}
+#sm{position:absolute;top:28px;left:0;min-width:200px;background:rgba(244,244,244,.97);border:1px solid #888;border-top:0;border-radius:0 0 6px 6px;box-shadow:0 8px 20px #0008;z-index:9500;padding:3px 0;font-size:15px}
+#sm a{display:block;padding:4px 22px;cursor:default;white-space:nowrap}#sm a:hover:not(.h){background:#4c7fc6;color:#fff}#sm a.h{color:#777;font-size:11px}#sm hr{border:0;border-top:1px solid #bbb;margin:3px 0}
 .gm{flex:1;min-height:0;display:flex;background:#7f1018}.mp{position:relative;flex:1;min-width:0;border-right:3px solid #7f1018;background:#8fc2e2}.mp svg{width:100%;height:100%;display:block}
 .bnr{position:absolute;top:8px;left:50%;transform:translateX(-50%);background:linear-gradient(#e0262e,#a50d14);color:#ffe9a6;padding:3px 28px;font-weight:700;font-size:13px;border:1px solid #ffd76a;box-shadow:0 2px 5px #0006;white-space:nowrap;z-index:2;clip-path:polygon(0 0,100% 0,97% 50%,100% 100%,0 100%,3% 50%)}
 .sd{width:290px;flex:none;background:#f3efe4;overflow:auto;padding:9px 11px;display:flex;flex-direction:column;gap:7px}.sd button{width:100%;border-radius:5px}.sd button[data-a=sb]{background:linear-gradient(#ff7a7a,#c1121f);color:#fff;font-weight:700;border-color:#7f1018}
@@ -104,17 +104,17 @@ table{border-collapse:collapse;width:100%;font-size:11.5px;font-variant-numeric:
 
 .gz{flex:1;min-height:0;position:relative;display:flex;background:#2f6a94;color:#fff;font:13px/1.35 "Noto Sans KR",sans-serif;user-select:none}
 .gw{flex:1;position:relative;min-height:0}.gv{position:absolute;inset:0;width:100%;height:100%;cursor:grab;touch-action:none}.gv:active{cursor:grabbing}
-.gh{position:absolute;left:12px;top:10px;pointer-events:none;display:flex;flex-direction:column;gap:6px;width:250px}
+.gh{position:absolute;left:12px;top:10px;pointer-events:none;display:flex;flex-direction:column;gap:6px;width:320px}
 .gb1,.gb2{background:linear-gradient(#f7f7f7,#d2d2d2);border:1px solid #6e6e6e;border-radius:7px;box-shadow:0 2px 6px #0007,inset 0 1px #fff;color:#161616}
-.gb1{padding:4px 12px 5px}.gm1{font:700 46px/1.1 "Noto Sans KR",sans-serif}.gs{font-size:12px;color:#444}
-.gb2{padding:0 12px}.gb2 div{display:flex;justify-content:space-between;padding:4px 0;border-top:1px solid #a8a8a8;font-size:12px}.gb2 div:first-child{border:0}.gb2 span{color:#444}
-.gx{position:absolute;right:10px;top:10px;display:flex;flex-direction:column;gap:5px}.gx div{width:30px;height:30px;border-radius:8px;border:1px solid #777;background:linear-gradient(#f4f4f4,#cfcfcf);color:#222;font:700 19px/28px sans-serif;text-align:center;cursor:pointer}
-.gp{position:absolute;left:50%;top:50%;width:min(340px,90%);transform:translate(-50%,-50%);background:#ececec;color:#161616;border:1px solid #555;border-radius:7px;z-index:5;box-shadow:0 12px 40px #000a;overflow:hidden;animation:gpi .2s}
+.gb1{padding:4px 12px 5px}.gm1{font:700 58px/1.1 "Noto Sans KR",sans-serif}.gs{font-size:15px;color:#444}
+.gb2{padding:0 12px}.gb2 div{display:flex;justify-content:space-between;padding:5px 0;border-top:1px solid #a8a8a8;font-size:15px}.gb2 div:first-child{border:0}.gb2 span{color:#444}
+.gx{position:absolute;right:10px;top:10px;display:flex;flex-direction:column;gap:5px}.gx div{width:40px;height:40px;border-radius:8px;border:1px solid #777;background:linear-gradient(#f4f4f4,#cfcfcf);color:#222;font:700 24px/38px sans-serif;text-align:center;cursor:pointer}
+.gp{position:absolute;left:50%;top:50%;width:min(460px,90%);transform:translate(-50%,-50%);background:#ececec;color:#161616;border:1px solid #555;border-radius:7px;z-index:5;box-shadow:0 12px 40px #000a;overflow:hidden;animation:gpi .2s}
 @keyframes gpi{from{transform:translate(-50%,-44%);opacity:0}}
-.gp h3{font-size:13px;text-align:center;padding:5px 30px;background:linear-gradient(#ececec,#bdbdbd);border-bottom:1px solid #777}.gpb{padding:10px 14px 14px}
+.gp h3{font-size:16px;text-align:center;padding:5px 30px;background:linear-gradient(#ececec,#bdbdbd);border-bottom:1px solid #777}.gpb{padding:10px 14px 14px}
 .gpx{position:absolute;left:8px;top:6px;width:13px;height:13px;border-radius:3px;background:linear-gradient(#ffb3a8,#d9302a);border:1px solid #8f2a20;cursor:pointer}
-.gp p{margin:0 0 8px;font-size:12.5px;line-height:1.5;color:#333}.gpi{font-size:12.5px;margin-bottom:10px;font-weight:700}
-.gbt{border-radius:11px;border:1px solid #888;background:linear-gradient(#f2f2f2,#cfcfcf);color:#888;padding:7px;cursor:pointer;text-align:center;font-weight:700}.gbt.ok{border-color:#4a6fa5;background:linear-gradient(#bcd5f5,#5f93d6);color:#0d2244}
+.gp p{margin:0 0 8px;font-size:16px;line-height:1.5;color:#333}.gpi{font-size:16px;margin-bottom:10px;font-weight:700}
+.gbt{border-radius:11px;border:1px solid #888;background:linear-gradient(#f2f2f2,#cfcfcf);color:#888;padding:10px;font-size:15px;cursor:pointer;text-align:center;font-weight:700}.gbt.ok{border-color:#4a6fa5;background:linear-gradient(#bcd5f5,#5f93d6);color:#0d2244}
 .gin{transform-box:fill-box;transform-origin:50% 100%}.gin.pop{animation:gpo .8s cubic-bezier(.3,1.6,.5,1)}
 @keyframes gpo{0%{transform:scale(0) translateY(-50px)}60%{transform:scale(1.4)}100%{transform:scale(1)}}
 .gring{fill:none;stroke:#ffd84a;stroke-width:3;transform-box:fill-box;transform-origin:center;animation:grn .9s forwards;pointer-events:none}@keyframes grn{to{transform:scale(6);opacity:0}}
@@ -416,32 +416,32 @@ const A={};
 const P=(la,lo)=>[+((lo-123.6)*67.4).toFixed(1),+((43.4-la)*88).toFixed(1)],PY=[39.02,125.75];
 /* ===== 재정관리 : 붉은별 제국 ===== */
 const GK='rs_empire3',GM=10;
-const GL=['게임 속 가상 표적. 해커들이 기밀과 돈을 노린다.','Game target. Hackers go after secrets and money.','ゲーム上の標的。ハッカーが機密と金を狙う。'],RS=['철길','Railway','鉄道'],RLR=['이 철길을 놓으면 생산이 10% 늘어난다.','Lay this track: +10% production.','この線路を敷くと生産+10%。'];
+const GL=['괴뢰와 반동들의 소굴. 우리의 애국적 콤퓨터 전사들이 그 비밀과 돈을 무료로 연구해 줄 것이다.','A den of puppets and reactionaries. Our patriotic computer warriors will study its secrets and money, free of charge.','傀儡と反動どもの巣窟。我らの愛国的コンピューター戦士が、その秘密と金を無料で研究してやろう。'],RS=['철길','Railway','鉄道'],RLR=['최고령도자 동지께서 펼치신 번영의 길에 새 철길을 놓는다. 철길이 하나 늘 때마다 나라의 생산은 10%씩 높아진다. 철도 로동자들에게 영광을!','A new track on the Supreme Leader’s road to prosperity. Every rail laid raises the nation’s production by 10%. Glory to the railway workers!','最高指導者同志が切り拓かれた繁栄の道に、新しい線路を敷く。線路が一本増えるごとに国の生産は10%高まる。鉄道労働者に栄光あれ！'];
 const FR=(la,lo)=>{const a=P(la,lo);return[145+(a[0]-145)*.3,385+(a[1]-385)*.3]},B=(ty,s,ic,la,lo,c,r,o,g,lr,x={})=>({ty,s,ic,c,r,o,g,lr,p:x.p||P(la,lo),...x}),
 CY=(s,ic,la,lo,c,o,lr,x)=>B('c',s,ic,la,lo,c,1.6,o,1.35,lr||GL,x),
 RW=(a,b,k)=>B('l',RS,'🛤️',0,0,Math.ceil(400*4.5**k),1,0,1,RLR,{mx:1,pts:[a,b],p:P((a[0]+b[0])/2,(a[1]+b[1])/2)});
 const PYS=[39.02,125.75],ANJ=[39.62,125.65],SIN=[40.1,124.4],WON=[39.15,127.45],HAM=[39.92,127.54],KIM=[40.67,129.2],CHO=[41.8,129.77],AOJ=[42.35,130.2],ST=[SIN,WON,KIM];
 const BD=[
-B('m',['안주탄광','Anju Mine','安州炭鉱'],'⛏️',39.62,125.65,50,1.55,1,1.3,['최고영도자 동지의 현명한 영도 밑에 강제로동으로 운영되는 탄광.','A forced-labour mine run under our Supreme Leader’s wise guidance.','最高指導者の賢明な指導の下、強制労働で運営される炭鉱。']),
-B('m',['덕천탄광','Deokcheon Mine','徳川炭鉱'],'⛏️',39.75,126.6,400,1.55,6,1.3,['새벽 4시에 애국가를 부르며 증산. 계획은 언제나 조금 더.','Workers sing the anthem at 4 a.m. The quota is always a little more.','作業員は午前4時に国歌を歌う。ノルマは常に少しだけ上乗せ。']),
-B('m',['아오지탄광','Aoji Mine','阿吾地炭鉱'],'⛏️',42.35,130.2,4000,1.55,40,1.3,['북쪽 끝의 전설적인 깊은 탄광. 강제로동, 하루 한 끼.','The legendary deep mine of the far north. Forced labour, one meal a day.','極北の伝説的な深い炭鉱。強制労働、食事は一日一回。']),
-B('r',['평양 화물역','Rail Depot','平壌貨物駅'],'🚉',39.0,125.55,300,1.55,4,1.3,['열차는 비밀 시간표대로 달린다. 연착은 태업이다.','Trains run on a secret timetable. A delay is sabotage.','列車は秘密のダイヤで走る。遅延は怠業とみなされる。']),
-B('w',['함흥 군수공장','Weapons Plant','咸興軍需工場'],'🏭',39.92,127.54,1500,1.6,.5,1.35,['석탄으로 용광로를 돌려 포탄을 찍어낸다. 석탄 4개로 무기 1개.','Coal feeds the furnaces. 4 coal make 1 weapon.','石炭で炉を回し砲弾を作る。石炭4個で武器1個。']),
-B('x',['러시아 수출','Russia Export','ロシア輸出'],'🚢',41.8,129.77,3000,1.6,.5,1.35,['밤마다 포탄이 러시아로 떠난다. 서류에는 "비료".','Shells leave for Russia by night. The paperwork says "fertilizer".','砲弾は夜ごとロシアへ。書類には「肥料」とある。']),
-CY(['삼성','Samsung','サムスン'],'📱',36.99,127.09,800,6),
-CY(['현대','Hyundai','ヒョンデ'],'🚙',37.57,126.98,1500,10),
-CY(['한수원','KHNP','韓国水力原子力'],'☢️',35.84,129.2,3000,20,['2014년 한국수력원자력이 해킹당해 자료가 유출됐다. 평양은 부인했다.','In 2014 South Korea’s nuclear operator was hacked and files leaked. Pyongyang denied it.','2014年、韓国の原発運営会社がハッキングされ資料が流出。平壌は否定した。']),
-CY(['도요타','Toyota','トヨタ'],'🚗',35.08,137.15,6000,35),
-CY(['닌텐도','Nintendo','任天堂'],'🎮',35.0,135.75,9000,50),
-CY(['혼다','Honda','ホンダ'],'🏍️',34.72,137.73,14000,75),
-CY(['도시바','Toshiba','東芝'],'💡',35.66,139.75,20000,100),
-CY(['히타치','Hitachi','日立'],'🚆',36.6,140.65,30000,150),
-CY(['미쓰비시중공업','Mitsubishi Heavy','三菱重工'],'🚀',34.69,135.2,45000,220),
-CY(['소니 픽처스','Sony Pictures','ソニー・ピクチャーズ'],'🎬',0,0,70000,330,['2014년 소니 픽처스가 해킹당했다. FBI는 북한을 지목했고 평양은 부인했다.','Sony Pictures was hacked in 2014. The FBI blamed North Korea; Pyongyang denied it.','2014年のソニー・ピクチャーズ襲撃。FBIは北朝鮮を名指しし、平壌は否定した。'],{p:[1700,420]}),
-CY(['방글라데시 은행','Bangladesh Bank','バングラデシュ銀行'],'🏦',0,0,110000,500,['2016년 가짜 SWIFT 주문으로 8,100만 달러가 털렸다. 라자루스 연관 보고.','In 2016 fake SWIFT orders stole US$81 million. Researchers linked it to Lazarus.','2016年、偽のSWIFT指示で8100万ドルが盗まれた。研究者はラザルスとの関連を指摘。'],{p:FR(23.73,90.4)}),
-CY(['바이비트','Bybit','バイビット'],'🪙',0,0,200000,800,['2025년 바이비트에서 약 14억 달러 상당의 암호화폐가 털렸다. FBI는 북한을 지목.','In 2025 about US$1.4 billion in crypto was stolen. The FBI blamed North Korea.','2025年、約14億ドルの暗号資産が流出。FBIは北朝鮮を名指しした。'],{p:FR(25.2,55.3)}),
+B('m',['안주탄광','Anju Mine','安州炭鉱'],'⛏️',39.62,125.65,50,1.55,1,1.3,['서방의 간첩들이 우리의 위대한 자유통일조선을 위해 기꺼이 일하러 찾아오는 영광의 탄광. 그들은 이렇게 행복했던 적이 없다고 말한다.','The glorious mine where Western spies come to work, of their own free will, for our great, united and free Korea. They say they have never been happier.','西側のスパイたちが、自らの意志で我らが偉大なる自由統一朝鮮のために働きに来る栄光の炭鉱。彼らは、これほど幸せだったことはないと語っている。']),
+B('m',['덕천탄광','Deokcheon Mine','徳川炭鉱'],'⛏️',39.75,126.6,400,1.55,6,1.3,['영웅적인 탄부들은 새벽 4시에 기쁨에 넘쳐 애국가를 부른다. 최고령도자 동지의 사랑 덕분에 이번 달 계획은 조금 더 늘었으니, 이 얼마나 큰 선물인가!','Our heroic miners rise joyfully at 4 a.m. to sing the anthem. Thanks to the Supreme Leader’s loving care, the quota has been raised a little — what a gift!','英雄的な炭鉱員たちは、午前4時に喜びに満ちて国歌を歌う。最高指導者同志の愛のおかげでノルマが少し増えた――なんと大きな贈り物だろう！']),
+B('m',['아오지탄광','Aoji Mine','阿吾地炭鉱'],'⛏️',42.35,130.2,4000,1.55,40,1.3,['북쪽 끝의 전설적인 깊은 탄광. 이곳에서 불순분자들은 모범적인 인민으로 거듭난다. 하루 한 끼 성대한 연회가 베풀어지니 불만이 있을 리 없다!','The legendary deep mine of the far north, where traitors are reborn as model citizens. A grand banquet is served once a day, so there can be no complaints!','極北の伝説的な深い炭鉱。ここで反動分子は模範的な人民に生まれ変わる。一日一度、盛大な宴が振る舞われるので、不満などあるはずがない！']),
+B('r',['평양 화물역','Rail Depot','平壌貨物駅'],'🚉',39.0,125.55,300,1.55,4,1.3,['최고령도자 동지께서 친히 발명하신 영광스러운 우리 렬차는 언제나 정시에 도착한다. “연착”이라는 말은 우리 말에 없다.','Our glorious trains, invented by the Supreme Leader himself, always arrive exactly on time. The word “delay” does not exist in our language.','最高指導者同志ご自身が発明された我らが栄光の列車は、常に時刻どおりに到着する。「遅延」という言葉は我が国の言語に存在しない。']),
+B('w',['함흥 군수공장','Weapons Plant','咸興軍需工場'],'🏭',39.92,127.54,1500,1.6,.5,1.35,['이곳에서 우리의 영웅적 로동계급은 석탄 4개를 정의의 무기 1개로 만들어, 평화를 사랑하는 인민을 제국주의 승냥이들로부터 지킨다.','Here our heroic working class turns 4 coal into 1 weapon of justice, to defend the peace-loving people from the imperialist wolves.','ここで我らが英雄的な労働階級は、石炭4個を正義の武器1個に変え、平和を愛する人民を帝国主義の狼どもから守る。']),
+B('x',['러시아 수출','Russia Export','ロシア輸出'],'🚢',41.8,129.77,3000,1.6,.5,1.35,['우리의 영광스러운 전우 로씨야에 조국의 가장 훌륭한 포탄이 공급된다. 영원한 전투적 우의 만세!','Our glorious brother in arms, Russia, is provided with the finest ammunition from our homeland. Long live our eternal friendship!','我らが栄光の戦友ロシアには、祖国が誇る最上の砲弾が供給される。永遠の友好万歳！']),
+CY(['삼성','Samsung','サムスン'],'📱',36.99,127.09,800,6,['남조선 괴뢰 재벌의 으뜸가는 돈줄. 우리의 애국적 콤퓨터 전사들이 그 비밀을 무료로 깊이 연구해 줄 것이다.','The greatest money-spinner of the puppet clique. Our patriotic computer warriors will study its secrets closely, free of charge.','南朝鮮傀儡財閥の筆頭の金づる。我らの愛国的コンピューター戦士が、その秘密を無料で丹念に研究してやろう。']),
+CY(['현대','Hyundai','ヒョンデ'],'🚙',37.57,126.98,1500,10,['괴뢰들은 자기네 자동차를 자랑한다. 우리의 기술자들은 이미 더 훌륭한 차를 발명하였으니, 설계도 몇 장만 있으면 된다.','The puppets boast about their cars. Our engineers have already invented a better one — it only needs a few of their blueprints.','傀儡どもは自国の自動車を自慢する。我らの技術者はすでにもっと優れた車を発明済みだ。あとは彼らの設計図が数枚あればよい。']),
+CY(['한수원','KHNP','韓国水力原子力'],'☢️',35.84,129.2,3000,20,['남조선 한수원은 2014년에 “해킹”을 당했다고 떠든다. 공화국은 해킹이 무엇인지도 모르며, 이 모략에 크게 분노한다.','The puppets’ nuclear company claims it was “hacked” in 2014. The Republic does not even know what hacking is, and is outraged by this slander.','南朝鮮の原発会社は2014年に「ハッキングされた」と騒いでいる。共和国はハッキングが何かすら知らず、この中傷に激しく憤っている。']),
+CY(['도요타','Toyota','トヨタ'],'🚗',35.08,137.15,6000,35,['일본 군국주의 반동들은 우리에게 갚을 빚이 산더미 같다. 우리는 그 빚을 자동차 회사 하나씩 받아낼 것이다.','The Japanese militarists owe us a mountain of debt. We will collect it one car company at a time.','日本の軍国主義反動どもは、我々に山ほどの負債を負っている。自動車会社ひとつずつ取り立ててやろう。']),
+CY(['닌텐도','Nintendo','任天堂'],'🎮',35.0,135.75,9000,50,['일본 반동들은 수염 난 배관공의 오락으로 우리 청소년들을 타락시키려 든다. 그 배관공은 본인의 안전을 위해 압수하겠다.','The Japanese reactionaries try to corrupt our youth with games about a mustached plumber. We will confiscate the plumber, for his own safety.','日本の反動どもは、髭の配管工のゲームで我が青少年を堕落させようとする。その配管工は、本人の安全のために没収する。']),
+CY(['혼다','Honda','ホンダ'],'🏍️',34.72,137.73,14000,75,['일본 반동들의 날랜 오토바이. 그러나 우리의 콤퓨터 전사들은 더 날래다. 기관의 비밀은 곧 인민의 재산이 될 것이다.','The Japanese reactionaries’ speedy motorcycles. Our computer warriors are faster still; the secrets of the engine will soon belong to the people.','日本の反動どもの俊足バイク。だが我らのコンピューター戦士はさらに速い。エンジンの秘密はまもなく人民の財産となる。']),
+CY(['도시바','Toshiba','東芝'],'💡',35.66,139.75,20000,100,['일본 반동들은 거리마다 전기를 펑펑 낭비한다. 우리의 어둠은 절약이다. 그러나 그들의 비밀 몇 가지가 있다면 당의 마음은 더욱 밝아질 것이다.','The Japanese reactionaries waste electricity lighting every street. Our darkness is thrift — but a few of their secrets would brighten the Party’s heart.','日本の反動どもは通りごとに電気を浪費している。我が国の暗闇は節約である。だが彼らの秘密がいくつかあれば、党の心はいっそう明るくなるだろう。']),
+CY(['히타치','Hitachi','日立'],'🚆',36.6,140.65,30000,150,['일본의 렬차는 최고령도자 동지께서 친히 발명하신 렬차와 수상쩍을 만큼 닮았다. 우리는 도둑맞은 것을 되찾을 뿐이다.','Japanese trains look suspiciously like the train invented by our Supreme Leader himself. We are only taking back what was stolen.','日本の列車は、最高指導者同志ご自身が発明された列車と怪しいほど似ている。我々は盗まれたものを取り戻すだけだ。']),
+CY(['미쓰비시중공업','Mitsubishi Heavy','三菱重工'],'🚀',34.69,135.2,45000,220,['일본 반동들은 로케트를 만든다. 우리의 로케트는 평화적인 위성만 쏘아 올리며, 그들의 설계를 연구하면 우리의 위성은 더욱 평화로워질 것이다.','The Japanese reactionaries build rockets. Ours launch only peaceful satellites, and studying their designs will make our satellites even more peaceful.','日本の反動どもはロケットを作る。我が国のロケットは平和的な衛星を打ち上げるだけであり、彼らの設計を研究すれば、我らの衛星はさらに平和的になるだろう。']),
+CY(['소니 픽처스','Sony Pictures','ソニー・ピクチャーズ'],'🎬',0,0,70000,330,['우리 최고령도자 동지를 모독한 불순한 영화는 세계의 정의로운 지지자들에게서 징벌을 받았다. 공화국은 이 일과 아무 상관이 없으나, 그들의 의로운 행동을 높이 칭찬한다.','The wicked film that insulted our Supreme Leader was punished by righteous supporters around the world. The Republic has nothing to do with it, but praises their noble deed.','最高指導者同志を侮辱した不埒な映画は、世界の義なる支持者たちによって懲罰を受けた。共和国はこの件と無関係だが、彼らの義挙を高く称える。'],{p:[1700,420]}),
+CY(['방글라데시 은행','Bangladesh Bank','バングラデシュ銀行'],'🏦',0,0,110000,500,['2016년, 방글라데시 은행의 8,100만 달러가 어쩐 일인지 휴가를 떠났다. 공화국은 그때 잠들어 있었으며 “라자루스”라는 이름은 들어본 적도 없다.','In 2016, 81 million dollars from a Bangladeshi bank somehow went on holiday. The Republic was asleep at the time and has never heard of anyone called “Lazarus”.','2016年、バングラデシュの銀行の8100万ドルがなぜか休暇に出かけた。共和国はそのとき眠っており、「ラザルス」などという名は聞いたこともない。'],{p:FR(23.73,90.4)}),
+CY(['바이비트','Bybit','バイビット'],'🪙',0,0,200000,800,['2025년, 14억 달러어치의 인터네트 돈이 외국 거래소에서 저절로 걸어 나갔다. 공화국은 모내기로 바빠서 아무것도 모른다.','In 2025, about 1.4 billion dollars of internet money walked out of a foreign exchange all by itself. The Republic was busy planting rice and knows nothing.','2025年、約14億ドル分のネット上のお金が外国の取引所から独りでに出て行った。共和国は田植えで忙しく、何も知らない。'],{p:FR(25.2,55.3)}),
 RW(PYS,ANJ,0),RW(ANJ,SIN,1),RW(PYS,WON,2),RW(WON,HAM,3),RW(HAM,KIM,4),RW(KIM,CHO,5),RW(CHO,AOJ,6),
-B('v',['침공군','Invasion Force','侵攻部隊'],'🎖️',38.3,127.2,3e8,1,0,1,['이제 남쪽으로 진군한다. 이것이 최종 목표.','The march south. This is the final goal.','南への進軍。これが最終目標。'],{mx:1})],
+B('v',['침공군','Invasion Force','侵攻部隊'],'🎖️',38.3,127.2,3e8,1,0,1,['인민군대는 이제 남녘의 고통받는 동포들을 해방하기 위해 진군한다. 그들은 길가에서 꽃다발을 들고 기다리고 있다. 이것이 조국통일의 영광스러운 최종 목표이다.','The People’s Army now marches south to liberate our suffering brothers, who are waiting at the roadside with flowers. This is the glorious final goal of reunification.','人民軍はいま、苦しむ南の同胞を解放するために進軍する。彼らは沿道で花束を持って待っている。これが祖国統一という栄光の最終目標である。'],{mx:1})],
 GU={m:'t/s',r:'t/s',c:'₩/s',w:'/s',x:'/s'},LB=[['석탄','Coal','石炭'],['무기','Weapons','武器'],['사이버공격','Cyberattacks','サイバー攻撃']],
 VB={c:[['공격','Attack','攻撃'],['강화','Upgrade','強化']],l:[['건설','Build','建設']],v:[['침공','Invade','侵攻']]},BU=[['건설','Build','建設'],['강화','Upgrade','強化']];
 const GD=()=>({won:100,coal:0,wp:0,cy:0,inv:0,lv:BD.map(()=>0),t:Date.now()});
@@ -462,7 +462,7 @@ const gsum=t=>BD.reduce((a,d,i)=>d.ty==t?a+go(i):a,0),grm=()=>BD.reduce((a,d,i)=
 let GR={mine:0,cy:0,sold:0,wm:0,xp:0};
 function gtick(dt){if(!(dt>0))return;const k=grm(),m=gsum('m')*k,h=2+gsum('r'),cy=gsum('c');G.coal+=m*dt;
 const w=Math.min(gsum('w')*k*dt,G.coal/4);G.coal-=w*4;G.wp+=w;const x=Math.min(gsum('x')*dt,G.wp);G.wp-=x;G.won+=x*60;
-const q=Math.min(h*dt,G.coal);G.coal-=q;G.won+=q*2+cy*dt;G.cy+=cy*dt/30;
+const q=Math.min(h*dt,G.coal);G.coal-=q;G.won+=q*6+cy*dt;G.cy+=cy*dt/30;
 const a=dt<1?.05:1,e=(k,v)=>GR[k]+=(v-GR[k])*a;GR.mine=m;GR.cy=cy;e('sold',q/dt);e('wm',w/dt);e('xp',x/dt)}
 function goff(sec){const e=Math.min(sec,28800),w0=G.won;for(let k=0;k<60;k++)gtick(e*.5/60);return{e,w:G.won-w0}}
 const NS='http://www.w3.org/2000/svg',mk=(g,tag,cls,txt,at)=>{const e=document.createElementNS(NS,tag);e.setAttribute('class',cls);if(txt)e.textContent=txt;for(const k in at)e.setAttribute(k,at[k]);g.append(e);setTimeout(()=>e.remove(),1400);return e};
@@ -472,14 +472,14 @@ function gfx(b,i){const g=$('#bg'+i,b),L=gl(i),n=$('.gin',g),t=L>1?'Lv '+L:'★'
 if(n){n.innerHTML=gsv(i,L);n.classList.remove('pop');void n.getBoundingClientRect();n.classList.add('pop');mk(g,'circle','gring','',{r:15});mk(g,'text','gfl',t,{y:-54});
 for(let k=0;k<8;k++){const a=k*.785,e=mk(g,'text','gst','★',{y:-17});e.style.setProperty('--dx',Math.cos(a)*36+'px');e.style.setProperty('--dy',Math.sin(a)*36+'px')}}
 else mk($('#gfxl',b),'text','gfl',t,{x:BD[i].p[0],y:BD[i].p[1]-8})}
-function gdo(b,i){const c=gc(i);if(gl(i)>=gm(i))return;if(G.won<c)return toast(nm(['자금 부족','Not enough money','資金不足']),'₩'+gf(c));G.won-=c;G.lv[i]++;gfx(b,i);gsave();if(BD[i].ty=='v')dialog(nm(['승리','Victory','勝利']),t('조국통일 위업 달성!'));A.mine.up(b)}
+function gdo(b,i){const c=gc(i);if(gl(i)>=gm(i))return;if(G.won<c)return toast(nm(['자금이 모자랍니다! 더 큰 충성과 증산을!','Not enough funds — more loyalty and more output!','資金不足！さらなる忠誠と増産を！']),'₩'+gf(c));G.won-=c;G.lv[i]++;gfx(b,i);gsave();if(BD[i].ty=='v')dialog(nm(['영광스러운 승리!','Glorious Victory!','栄光の勝利！']),t('조국통일 위업 달성!'));A.mine.up(b)}
 function gbeam(b,i){const a=P(...PY),p=BD[i].p,L=$('#gfxl',b);mk(L,'path','gbm','',{d:`M${a}Q${(a[0]+p[0])/2},${Math.min(a[1],p[1])-90} ${p}`});mk(L,'text','gfl',nm(BD[i].s),{x:p[0],y:p[1]-36})}
 function gpop(b,i){b._p=i;const p=$('.gp',b);p.hidden=i==null;if(i==null)return;const d=BD[i];
 p.innerHTML=`<div class="gpx" data-x="1"></div><h3>${d.ic} ${nm(d.s)}</h3><div class="gpb"><p>${nm(d.lr)}</p><div class="gpi"></div><div class="gbt" data-b="${i}"></div></div>`;A.mine.up(b)}
 const gst=i=>{const d=BD[i],L=gl(i);return d.ty=='l'?'+10%':d.ty=='v'?'₩'+gf(d.c):L?`Lv ${L}/${gm(i)} · +${gr(go(i))} ${GU[d.ty]}`+(L<gm(i)?` → +${gr(d2(i,L))}`:''):`+${gr(d.o)} ${GU[d.ty]}`};
 const tbl=()=>BD.filter(d=>d.o).map(d=>nm(d.s)+': ₩'+d.c+' x'+d.r+' / x'+d.g).join('\n'),LP=d=>'M'+d.pts.map(q=>P(...q)).join('L');
 A.bal={t:'Balance',i:'mine',w:560,h:260,init(b){b.className+=' pn';b.style.whiteSpace='pre';b.textContent=tbl()}};
-A.mine={t:'김의 재정',m:'김의 재정',i:'mine',w:1100,h:700,x:8,y:64,init(b){
+A.mine={t:'김의 재정',m:'김의 재정',i:'mine',get w(){return Math.max(1100,Math.round(innerWidth*.9))},get h(){return Math.max(700,Math.round(innerHeight*.84))},get x(){return Math.max(8,Math.round((innerWidth-this.w)/2))},y:64,init(b){
 b._p=null;const V=b._v=b._v||{x:-20,y:-40,w:1300,h:860},lab=(d,y,n)=>`<text class="gn" y="${y}">${n?nm(d.s):''}</text><text class="gp2" y="${y+10}"></text>`;
 b.innerHTML=`<div class="gz"><div class="gw"><svg class="gv" viewBox="${V.x} ${V.y} ${V.w} ${V.h}"><rect x="-3000" y="-3000" width="7000" height="7000" fill="#2f6a94"/>
 <path d="${MAP.nb}" fill="#7e9470" opacity=".6"/><path d="${JP}" fill="#8d9886" stroke="#556"/><path id="skp" d="${MAP.sk}" fill="#8d9886" stroke="#556"/><path d="${MAP.nk}" fill="#5f9a4f" stroke="#1d4a18"/>
@@ -497,7 +497,7 @@ svg.onpointermove=e=>{if(!dr)return;const dx=e.clientX-dr.x,dy=e.clientY-dr.y;mv
 svg.onpointerup=e=>{const q=document.elementFromPoint(e.clientX,e.clientY)?.closest('.gbd');if(dr&&mv<6&&q)gpop(b,+q.dataset.i);dr=null};
 svg.onwheel=e=>{e.preventDefault();const p=pt(e);zoom(e.deltaY<0?.85:1.18,p.x,p.y)};
 b.onclick=e=>{const z=e.target.closest('[data-z]'),x=e.target.closest('[data-b]');if(z)zoom(+z.dataset.z>0?.8:1.25,V.x+V.w/2,V.y+V.h/2);else if(x)gdo(b,+x.dataset.b);else if(e.target.closest('[data-x]'))gpop(b,null)}},
-up(b){const k=s=>$(`[data-k=${s}]`,b);if(!k('won'))return;const inc=GR.sold*2+GR.xp*60+GR.cy,vi=BD.length-1;
+up(b){const k=s=>$(`[data-k=${s}]`,b);if(!k('won'))return;const inc=GR.sold*6+GR.xp*60+GR.cy,vi=BD.length-1;
 k('won').textContent='₩ '+gf(G.won);k('wr').textContent='+₩'+gr(inc)+'/s';
 k('v1').textContent=`${gf(G.coal)} t · ${gr(GR.sold)}/s`;k('v2').textContent=`${gf(G.wp)} · ${gr(GR.xp)}/s`;k('v3').textContent=`${gf(G.cy)} · +₩${gr(GR.cy)}/s`;
 if(!G.inv&&G.won>=gc(vi))G.inv=1;
@@ -580,11 +580,12 @@ dk.onclick=e=>{const d=e.target.closest('[data-d],[data-m]');if(!d)return;if(d.d
  if(wins[k])return restore(k);d.classList.add('bn');setTimeout(()=>{d.classList.remove('bn');openApp(k)},720)};
 /* 붉은별 메뉴 · 언어 */
 const sm=$('#sm');
-function renderMenu(){sm.innerHTML=`<a data-x="about">${t('콤퓨터정보')}</a><hr><a class="h">${t('언어')}</a>${[['ko','조선말'],['en','English'],['ja','日本語']].map(([c,n])=>`<a data-l="${c}">${c==L?'✓':'&nbsp;&nbsp;'} ${n}</a>`).join('')}<hr><a data-x="set">${t('체계환경설정')}…</a>`}
+function renderMenu(){sm.innerHTML=`<a data-x="about">${t('콤퓨터정보')}</a><hr><a class="h">${t('언어')}</a>${[['ko','조선말'],['en','English'],['ja','日本語']].map(([c,n])=>`<a data-l="${c}">${c==L?'✓':'&nbsp;&nbsp;'} ${n}</a>`).join('')}<hr><a data-r="1">${nm(['초기화','Reset','初期化'])}</a><hr><a data-x="set">${t('체계환경설정')}…</a>`}
 function setLang(l){L=l;document.documentElement.lang=l;$$('[data-t]').forEach(e=>e.textContent=t(e.dataset.t));Object.keys(wins).filter(k=>k.startsWith('dl')).forEach(closeW);
  for(const id in wins){const w=wins[id];$('.t span',w.el).textContent=t(w.a.t);w.a.init(w.body,id);w.a.up&&w.a.up(w.body)}const f0=Object.keys(wins).find(k=>wins[k].el.classList.contains('f'));$('#an').textContent=f0?t(wins[f0].a.m||wins[f0].a.t):t('파일열람기');renderMenus(f0?wins[f0].a:{});renderDock()}
 $('#stb').onclick=e=>{renderMenu();sm.hidden=!sm.hidden};
-sm.onclick=e=>{const a=e.target.closest('a');if(!a)return;sm.hidden=true;if(a.dataset.l)setLang(a.dataset.l);if(a.dataset.x)openApp(a.dataset.x)};
+sm.onclick=e=>{const a=e.target.closest('a');if(!a)return;sm.hidden=true;if(a.dataset.l)setLang(a.dataset.l);if(a.dataset.x)openApp(a.dataset.x);if(a.dataset.r)resetDlg()};
+function resetDlg(){const id='dl'+ ++nid;openApp(id,{t:nm(['초기화','Reset','初期化']),i:'fm',w:420,h:230,init(b){b.className+=' ab';b.innerHTML=`<img src="${IM.fm}" style="width:52px"><div>${nm(['처음부터 다시 시작할까요? 모든 진행이 사라집니다.','Start over from scratch? All progress will be lost.','最初からやり直しますか？すべての進行が消えます。'])}</div><div><button data-y>${t('확인')}</button> <button data-n>${nm(['취소','Cancel','キャンセル'])}</button></div>`;$('[data-y]',b).onclick=()=>{closeW(id);G=GD();GR={mine:0,cy:0,sold:0,wm:0,xp:0};gsave();const w=wins.mine;if(w){w.a.init(w.body,'mine');w.a.up(w.body)}};$('[data-n]',b).onclick=()=>closeW(id)}})}
 document.addEventListener('pointerdown',e=>{if(!sm.contains(e.target)&&e.target.id!='stb')sm.hidden=true});
 function helpDlg(){dialog('안내',[1,2,3,4].map(i=>t(['1. 지도에서 탄광을 눌러 갱도와 합숙소를 건설·확장하십시오.','2. 석탄은 열차로 평양에 수송되어 자금이 됩니다.','3. 붉은 경보가 뜨면 눌러서 사상교양을 실시하십시오.','4. 계획을 완수할 때마다 다음 과제는 더 어려워집니다.'][i-1])).join('<br>'))}
 function renderMenus(a){$('#mn').innerHTML=(a.mn||['파일','편집','보기','창문','도움말']).map(k=>`<a data-h="${k=='도움말'?1:0}">${t(k)}</a>`).join('')}
