@@ -24,7 +24,7 @@ button:active:not(:disabled){background:linear-gradient(#9fc0ee,#5f93d6)}button:
 #mb>*{flex:none}#mb .st{height:28px;cursor:pointer}#mb b{margin:0 12px 0 6px}#mb a{padding:0 9px;cursor:default}#mb a:hover{background:#4c7fc6;color:#fff}#mb .sp{flex:1}#mb .tr{height:28px}#ck{margin:0 10px 0 6px}
 .w{position:absolute;display:flex;flex-direction:column;background:#fff;border-radius:6px 6px 0 0;box-shadow:0 0 0 1px rgba(0,0,0,.45),0 10px 28px rgba(0,0,0,.4);resize:both;overflow:hidden;min-width:260px;min-height:120px}
 .w.f{box-shadow:0 0 0 1px rgba(0,0,0,.6),0 18px 46px rgba(0,0,0,.6)}
-.t{height:23px;flex:none;background:linear-gradient(#ececec,#d3d3d3 48%,#bdbdbd);border-bottom:1px solid #707070;display:flex;align-items:center;padding:0 7px;font-size:13px;text-shadow:0 1px 0 #fffa;cursor:default}
+.t{height:23px;flex:none;background:linear-gradient(#ececec,#d3d3d3 48%,#bdbdbd);border-bottom:1px solid #707070;display:flex;align-items:center;padding:0 7px;font-size:13px;text-shadow:0 1px 0 #fffa;cursor:default;touch-action:none}
 .t span{flex:1;text-align:center;margin-right:52px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .l{width:13px;height:13px;border-radius:50%;margin-right:5px;border:1px solid #777;background:radial-gradient(circle at 40% 30%,#fff,#c4c4c4 45%,#8e8e8e);cursor:pointer}
 .f .l:nth-child(1){background:radial-gradient(circle at 40% 30%,#ffd5cd,#e8493b 55%,#a02a20);border-color:#8f2a21}
@@ -404,8 +404,9 @@ function openApp(id,a=A[id]){if(wins[id])return restore(id);
  el.innerHTML=`<div class="t"><i class="l" data-a="x"></i><i class="l" data-a="m"></i><i class="l" data-a="z"></i><span>${t(a.t)}</span></div><div class="c"></div>`;
  desk.append(el);const w=wins[id]={el,a,body:$('.c',el)};a.init(w.body,id);a.up&&a.up(w.body);
  el.addEventListener('pointerdown',()=>focus(id));
- const h=$('.t',el);h.addEventListener('pointerdown',e=>{if(e.target.dataset.a)return;const ox=e.clientX-el.offsetLeft,oy=e.clientY-el.offsetTop;h.setPointerCapture(e.pointerId);
-  h.onpointermove=m=>{el.style.left=m.clientX-ox+'px';el.style.top=Math.max(28,m.clientY-oy)+'px'};h.onpointerup=()=>{h.onpointermove=null}});
+ const h=$('.t',el);h.addEventListener('pointerdown',e=>{if(e.target.dataset.a||e.button!==0)return;e.preventDefault();const ox=e.clientX-el.offsetLeft,oy=e.clientY-el.offsetTop;try{h.setPointerCapture(e.pointerId)}catch(_){}
+  const end=()=>{h.onpointermove=null};
+  h.onpointermove=m=>{if(!m.buttons){end();return}el.style.left=m.clientX-ox+'px';el.style.top=Math.max(64,m.clientY-oy)+'px'};h.onpointerup=end;h.onpointercancel=end;h.onlostpointercapture=end});
  h.addEventListener('click',e=>{const k=e.target.dataset.a;if(k=='x')closeW(id);if(k=='m')mini(id);
   if(k=='z'){if(el._p){el.style.cssText=el._p;el._p=0}else{el._p=el.style.cssText;el.style.cssText='left:0;top:28px;width:100%;height:calc(100% - 28px);z-index:'+zi}}});
  focus(id);renderDock()}
@@ -478,7 +479,7 @@ p.innerHTML=`<div class="gpx" data-x="1"></div><h3>${d.ic} ${nm(d.s)}</h3><div c
 const gst=i=>{const d=BD[i],L=gl(i);return d.ty=='l'?'+10%':d.ty=='v'?'₩'+gf(d.c):L?`Lv ${L}/${gm(i)} · +${gr(go(i))} ${GU[d.ty]}`+(L<gm(i)?` → +${gr(d2(i,L))}`:''):`+${gr(d.o)} ${GU[d.ty]}`};
 const tbl=()=>BD.filter(d=>d.o).map(d=>nm(d.s)+': ₩'+d.c+' x'+d.r+' / x'+d.g).join('\n'),LP=d=>'M'+d.pts.map(q=>P(...q)).join('L');
 A.bal={t:'Balance',i:'mine',w:560,h:260,init(b){b.className+=' pn';b.style.whiteSpace='pre';b.textContent=tbl()}};
-A.mine={t:'김의 재정',m:'김의 재정',i:'mine',w:1100,h:700,x:8,y:34,init(b){
+A.mine={t:'김의 재정',m:'김의 재정',i:'mine',w:1100,h:700,x:8,y:64,init(b){
 b._p=null;const V=b._v=b._v||{x:-20,y:-40,w:1300,h:860},lab=(d,y,n)=>`<text class="gn" y="${y}">${n?nm(d.s):''}</text><text class="gp2" y="${y+10}"></text>`;
 b.innerHTML=`<div class="gz"><div class="gw"><svg class="gv" viewBox="${V.x} ${V.y} ${V.w} ${V.h}"><rect x="-3000" y="-3000" width="7000" height="7000" fill="#2f6a94"/>
 <path d="${MAP.nb}" fill="#7e9470" opacity=".6"/><path d="${JP}" fill="#8d9886" stroke="#556"/><path id="skp" d="${MAP.sk}" fill="#8d9886" stroke="#556"/><path d="${MAP.nk}" fill="#5f9a4f" stroke="#1d4a18"/>
